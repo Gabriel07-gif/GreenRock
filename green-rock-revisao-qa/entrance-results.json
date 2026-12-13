@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "WebGL: três etapas, rotação/zoom por rolagem, painéis inativos fora do teclado e pular apresentação",
+    "Animação ajustada a 1100×620, 1366×768, 1440×1000 e 1920×1080",
+    "Cena e recursos WebGL liberados ao reduzir a janela ou ativar movimento reduzido",
+    "Celular, touch e movimento reduzido não baixam bibliotecas, modelos ou texturas 3D",
+    "Sem WebGL: apresentação estática e acesso ao conteúdo continuam funcionando",
+    "Falha no modelo 3D: fallback estático sem bloquear a navegação"
+  ],
+  "errors": [],
+  "accessibility": [],
+  "status": "passed",
+  "testedAt": "2026-12-13T01:21:02.635Z"
+}

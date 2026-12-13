@@ -1,0 +1,26 @@
+{
+  "engine": "webkit",
+  "widths": [
+    320,
+    360,
+    390,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "pages": 25,
+  "accessibility": [],
+  "errors": [],
+  "failed": [],
+  "checks": [
+    "25 páginas: conteúdo, imagens, idioma, títulos, 51 links internos e âncoras",
+    "Layout sem transbordamento nas sete larguras de 320 a 1920 px",
+    "Diretório: categorias, acentos, busca ampliada, URL, voltar, limpar e ausência de resultados",
+    "Dois formulários: validação acessível, prévia segura, destinos corretos, edição, cópia e fallback; sem envio automático",
+    "Teclado, menu móvel, conteúdo sem JavaScript e página 404 real",
+    "Sem erros JavaScript, recursos quebrados ou violações detectadas pelo axe nas páginas estáticas"
+  ],
+  "status": "passed",
+  "testedAt": "2026-12-13T17:39:19.737Z"
+}

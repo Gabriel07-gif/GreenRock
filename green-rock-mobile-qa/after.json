@@ -1,0 +1,240 @@
+{
+  "/": {
+    "resources": [
+      {
+        "path": "/assets/fonts.css",
+        "bytes": 6117
+      },
+      {
+        "path": "/assets/style.css",
+        "bytes": 36234
+      },
+      {
+        "path": "/assets/refinements.css",
+        "bytes": 13223
+      },
+      {
+        "path": "/assets/app.js",
+        "bytes": 11264
+      },
+      {
+        "path": "/assets/entry.css",
+        "bytes": 6921
+      },
+      {
+        "path": "/assets/entry.js",
+        "bytes": 2584
+      },
+      {
+        "path": "/assets/contrast.css",
+        "bytes": 4515
+      },
+      {
+        "path": "/assets/mobile.css",
+        "bytes": 3949
+      },
+      {
+        "path": "/assets/logo.svg",
+        "bytes": 355
+      },
+      {
+        "path": "/assets/chapada.webp",
+        "bytes": 129456
+      },
+      {
+        "path": "/assets/webfont-3-400.woff2",
+        "bytes": 18684
+      },
+      {
+        "path": "/assets/webfont-3-600.woff2",
+        "bytes": 18596
+      },
+      {
+        "path": "/assets/webfont-1-600.woff2",
+        "bytes": 18496
+      },
+      {
+        "path": "/assets/webfont-3-700.woff2",
+        "bytes": 18228
+      },
+      {
+        "path": "/assets/agua.webp",
+        "bytes": 96490
+      }
+    ],
+    "bytes": 385112,
+    "cls": 0,
+    "images": [
+      {
+        "src": "http://127.0.0.1:4173/assets/logo.svg",
+        "width": 150,
+        "loaded": true
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/chapada.webp",
+        "width": 349,
+        "loaded": true
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/agua.webp",
+        "width": 349,
+        "loaded": true
+      },
+      {
+        "src": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/agua.webp",
+        "width": 349,
+        "loaded": false
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/chapada.webp",
+        "width": 349,
+        "loaded": false
+      },
+      {
+        "src": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/logo.svg",
+        "width": 150,
+        "loaded": true
+      }
+    ]
+  },
+  "/consultores/": {
+    "resources": [
+      {
+        "path": "/assets/fonts.css",
+        "bytes": 6117
+      },
+      {
+        "path": "/assets/style.css",
+        "bytes": 36234
+      },
+      {
+        "path": "/assets/refinements.css",
+        "bytes": 13223
+      },
+      {
+        "path": "/assets/contrast.css",
+        "bytes": 4515
+      },
+      {
+        "path": "/assets/consultants.css",
+        "bytes": 8200
+      },
+      {
+        "path": "/assets/app.js",
+        "bytes": 11264
+      },
+      {
+        "path": "/assets/mobile.css",
+        "bytes": 3949
+      },
+      {
+        "path": "/assets/logo.svg",
+        "bytes": 355
+      },
+      {
+        "path": "/assets/webfont-3-400.woff2",
+        "bytes": 18684
+      },
+      {
+        "path": "/assets/webfont-1-600.woff2",
+        "bytes": 18496
+      },
+      {
+        "path": "/assets/webfont-3-600.woff2",
+        "bytes": 18596
+      },
+      {
+        "path": "/assets/webfont-3-700.woff2",
+        "bytes": 18228
+      },
+      {
+        "path": "/assets/webfont-1-500.woff2",
+        "bytes": 18604
+      },
+      {
+        "path": "/assets/consultores/joyce.webp",
+        "bytes": 40576
+      },
+      {
+        "path": "/assets/consultores/tomaz.webp",
+        "bytes": 28200
+      },
+      {
+        "path": "/assets/consultores/fatima.webp",
+        "bytes": 12996
+      },
+      {
+        "path": "/assets/consultores/luana.webp",
+        "bytes": 31250
+      },
+      {
+        "path": "/assets/consultores/erika.webp",
+        "bytes": 34634
+      }
+    ],
+    "bytes": 324121,
+    "cls": 0,
+    "images": [
+      {
+        "src": "http://127.0.0.1:4173/assets/logo.svg",
+        "width": 150,
+        "loaded": true
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/consultores/joyce.webp",
+        "width": 175,
+        "loaded": true
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/consultores/tomaz.webp",
+        "width": 135,
+        "loaded": true
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/consultores/fatima.webp",
+        "width": 170,
+        "loaded": true
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/consultores/luana.webp",
+        "width": 170,
+        "loaded": true
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/consultores/erika.webp",
+        "width": 159,
+        "loaded": true
+      },
+      {
+        "src": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "src": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "src": "",
+        "width": 0,
+        "loaded": false
+      },
+      {
+        "src": "http://127.0.0.1:4173/assets/logo.svg",
+        "width": 150,
+        "loaded": true
+      }
+    ]
+  }
+}

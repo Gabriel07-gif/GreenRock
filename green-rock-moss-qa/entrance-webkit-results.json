@@ -1,0 +1,21 @@
+{
+  "engine": "webkit",
+  "checks": [
+    "Quatro etapas, avanço e retorno reais do vídeo, painéis inativos fora do teclado",
+    "Capítulos clicáveis, foco preservado ao trocar a etapa e opção de pular",
+    "Sem sobreposição nas quatro etapas em 1100×620, 1366×768, 1440×1000 e 1920×1080",
+    "Mídia liberada ao reduzir a janela ou ativar movimento reduzido",
+    "Celular, touch e movimento reduzido não baixam imagem, vídeo ou controlador",
+    "Falha de mídia mantém apresentação estática e acesso ao conteúdo"
+  ],
+  "errors": [],
+  "accessibility": [],
+  "mediaTimes": [
+    0,
+    1.8340019,
+    3.4183315,
+    5.0003189
+  ],
+  "status": "passed",
+  "testedAt": "2026-12-13T22:41:32.914Z"
+}

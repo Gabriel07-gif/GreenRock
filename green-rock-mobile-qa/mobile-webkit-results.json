@@ -1,0 +1,10 @@
+{
+  "engine": "webkit",
+  "checks": [
+    "Toque: menu, filtros, busca e contato nominal em sete tamanhos, incluindo paisagem"
+  ],
+  "errors": [],
+  "networkFailures": [],
+  "status": "failed",
+  "failure": "AssertionError [ERR_ASSERTION]: 200% text overflow: /contato/"
+}

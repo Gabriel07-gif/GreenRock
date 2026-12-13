@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "engine": "webkit",
+  "profiles": 8,
+  "filters": 7,
+  "portraitAndLattesMatches": 8,
+  "contactFlows": 8,
+  "consoleErrors": [],
+  "failedResources": [],
+  "externalRequests": [],
+  "testedAt": "2026-12-13T17:40:30.527Z"
+}

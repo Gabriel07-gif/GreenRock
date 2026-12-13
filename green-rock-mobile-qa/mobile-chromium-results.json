@@ -1,0 +1,18 @@
+{
+  "engine": "chromium",
+  "checks": [
+    "Toque: menu, filtros, busca e contato nominal em sete tamanhos, incluindo paisagem",
+    "Controles principais com pelo menos 44 px, texto a 200% e nenhuma mídia da apresentação no celular",
+    "Economia de dados, conexão 3G, 2 GB de memória e 2 núcleos abrem direto no conteúdo",
+    "Celular com rede de 1,6 Mbps, latência de 150 ms e CPU 4× mais lenta: menu funcional e recursos abaixo de 500 kB"
+  ],
+  "errors": [],
+  "networkFailures": [],
+  "throttled": {
+    "resourceBytes": 385051,
+    "lcpMs": 1848,
+    "cls": 0.00040002403702171086,
+    "heroSource": "http://127.0.0.1:4173/assets/chapada.webp"
+  },
+  "status": "passed"
+}
