@@ -1,0 +1,7 @@
+analysis/
+qa/
+node_modules/
+*.tar.gz
+*.zip
+__pycache__/
+*.log

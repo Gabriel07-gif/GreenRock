@@ -1,0 +1,9 @@
+# Local previews and development evidence; published files live in green-rock-site/dist.
+green-rock-*-qa/
+*.log
+**/node_modules/
+**/__pycache__/
+**/.vercel/
+**/.env
+**/.env.*
+!**/.env.example

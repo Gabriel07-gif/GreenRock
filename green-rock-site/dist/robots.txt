@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://green-rock-esg-hub-2027.projetochatplus.chatgpt.site/sitemap.xml

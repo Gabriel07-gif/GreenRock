@@ -1,0 +1,545 @@
+{
+  "contact": {
+    "email": "contato@greenrockambiental.com.br",
+    "phone": "(85) 98525-6284",
+    "phoneInternational": "5585985256284"
+  },
+  "consultants": [
+    {
+      "id": "joyce",
+      "area": "Qualidade, monitoramento e geoestatística",
+      "groups": [
+        "agua",
+        "territorio"
+      ],
+      "icon": "monitoring",
+      "contactArea": "agua",
+      "summary": "Geóloga e mestre em Geologia. Pesquisa hidrogeologia, geoquímica, geoestatística e geotecnologias aplicadas ao ambiente.",
+      "topics": [
+        "Qualidade da água",
+        "Geoestatística",
+        "Hidrogeologia"
+      ],
+      "keywords": [
+        "monitoramento",
+        "geóloga",
+        "poço",
+        "hidroambiental"
+      ],
+      "name": "Joyce Shantala Fernandes de Oliveira Sousa",
+      "lattesId": "3834836660453746",
+      "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/3834836660453746",
+      "photo": "/assets/consultores/joyce.png",
+      "photoWidth": 175,
+      "photoHeight": 170,
+      "photoSource": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/3834836660453746",
+      "sourceCheckedAt": "2026-12-13"
+    },
+    {
+      "id": "tomaz",
+      "area": "Geoprocessamento",
+      "groups": [
+        "territorio"
+      ],
+      "icon": "mapping",
+      "contactArea": "geoprocessamento",
+      "summary": "Geólogo, geógrafo e mestre em Geologia. Atua em pesquisas de sensoriamento remoto, análises geoambientais, risco e vulnerabilidade ambiental.",
+      "topics": [
+        "Mapas e SIG",
+        "Sensoriamento remoto",
+        "Análise geoambiental"
+      ],
+      "keywords": [
+        "geólogo",
+        "geógrafo",
+        "geotecnologias",
+        "cartografia"
+      ],
+      "name": "Tomaz Alexandre da Silva Neto",
+      "lattesId": "9990376032095732",
+      "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/9990376032095732",
+      "photo": "/assets/consultores/tomaz.png",
+      "photoWidth": 135,
+      "photoHeight": 170,
+      "photoSource": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/9990376032095732",
+      "sourceCheckedAt": "2026-12-13"
+    },
+    {
+      "id": "fatima",
+      "area": "Química industrial e assessoria jurídica ambiental",
+      "groups": [
+        "quimica",
+        "juridico"
+      ],
+      "icon": "chemistry",
+      "contactArea": "quimica",
+      "summary": "Graduada em Química Industrial e Direito, com mestrado em Engenharia Civil na área de Saneamento Ambiental. Experiência em análises químicas e caracterização de materiais.",
+      "topics": [
+        "Química industrial",
+        "Assessoria jurídica ambiental",
+        "Caracterização de materiais"
+      ],
+      "keywords": [
+        "química",
+        "direito",
+        "ESG",
+        "análises físico-químicas"
+      ],
+      "name": "Fátima Andréa Lima Girão",
+      "lattesId": "6718913975054609",
+      "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/6718913975054609",
+      "photo": "/assets/consultores/fatima.png",
+      "photoWidth": 170,
+      "photoHeight": 170,
+      "photoSource": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/6718913975054609",
+      "sourceCheckedAt": "2026-12-13",
+      "contactAreas": {
+        "quimica": "quimica",
+        "juridico": "juridico"
+      }
+    },
+    {
+      "id": "luana",
+      "area": "Assessoria jurídica ambiental",
+      "groups": [
+        "juridico"
+      ],
+      "icon": "scales",
+      "contactArea": "juridico",
+      "summary": "Contato para demandas de assessoria jurídica ambiental, com avaliação de escopo e disponibilidade pela Green Rock.",
+      "topics": [
+        "Assessoria jurídica",
+        "Demandas ambientais"
+      ],
+      "keywords": [
+        "direito",
+        "jurídico",
+        "legal"
+      ],
+      "name": "Luana Maria dos Santos Mendes",
+      "lattesId": "7119538989513199",
+      "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/7119538989513199",
+      "photo": "/assets/consultores/luana.png",
+      "photoWidth": 170,
+      "photoHeight": 170,
+      "photoSource": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/7119538989513199",
+      "sourceCheckedAt": "2026-12-13"
+    },
+    {
+      "id": "erika",
+      "area": "Monitoramento e qualidade de águas",
+      "groups": [
+        "agua"
+      ],
+      "icon": "water",
+      "contactArea": "agua",
+      "summary": "Química industrial, mestre e doutora em Engenharia Civil, na área de Saneamento Ambiental. Experiência em análises químicas, tratamento e monitoramento de águas e efluentes.",
+      "topics": [
+        "Qualidade de águas",
+        "Monitoramento",
+        "Efluentes"
+      ],
+      "keywords": [
+        "química",
+        "recursos hídricos",
+        "saneamento",
+        "água"
+      ],
+      "name": "Érika de Almeida Sampaio Braga",
+      "lattesId": "9177046339399167",
+      "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/9177046339399167",
+      "photo": "/assets/consultores/erika.png",
+      "photoWidth": 159,
+      "photoHeight": 170,
+      "photoSource": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/9177046339399167",
+      "sourceCheckedAt": "2026-12-13"
+    },
+    {
+      "id": "joel",
+      "area": "Rochas ornamentais",
+      "groups": [
+        "rochas"
+      ],
+      "icon": "stone",
+      "contactArea": "rochas",
+      "summary": "Geólogo, mestre e doutor em Geologia. Atua com mineralogia, caracterização de argilas, petrografia de minerais e minérios e técnicas de análise de materiais.",
+      "topics": [
+        "Mineralogia",
+        "Petrografia",
+        "Caracterização tecnológica"
+      ],
+      "keywords": [
+        "geólogo",
+        "petrógrafo",
+        "rochas",
+        "mineração"
+      ],
+      "name": "Joel Pedrosa Sousa",
+      "lattesId": "5694728077517624",
+      "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/5694728077517624",
+      "photo": "/assets/consultores/joel.png",
+      "photoWidth": 170,
+      "photoHeight": 170,
+      "photoSource": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/5694728077517624",
+      "sourceCheckedAt": "2026-12-13"
+    },
+    {
+      "id": "luzia",
+      "area": "Rochas ornamentais",
+      "groups": [
+        "rochas"
+      ],
+      "icon": "stone",
+      "contactArea": "rochas",
+      "summary": "Geóloga, mestre e doutora em Geologia. Experiência em geologia ambiental e caracterização tecnológica de rochas ornamentais.",
+      "topics": [
+        "Rochas ornamentais",
+        "Caracterização tecnológica",
+        "Geologia ambiental"
+      ],
+      "keywords": [
+        "geóloga",
+        "rochas de revestimento",
+        "mineração"
+      ],
+      "name": "Luzia Suerlange Araujo dos Santos Mendes",
+      "lattesId": "4632882422057074",
+      "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/4632882422057074",
+      "photo": "/assets/consultores/luzia.png",
+      "photoWidth": 129,
+      "photoHeight": 170,
+      "photoSource": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/4632882422057074",
+      "sourceCheckedAt": "2026-12-13"
+    },
+    {
+      "id": "heury",
+      "area": "Geologia regional e licenciamento ambiental",
+      "groups": [
+        "ambiental"
+      ],
+      "icon": "geology",
+      "contactArea": "ambiental",
+      "summary": "Geólogo e mestre em Geologia. Atua em geologia regional, licenciamento ambiental e estudos geoambientais que integram topografia e sensoriamento remoto.",
+      "topics": [
+        "Geologia regional",
+        "Licenciamento ambiental",
+        "Estudos geoambientais"
+      ],
+      "keywords": [
+        "geólogo",
+        "licenças",
+        "uso e ocupação",
+        "meio ambiente"
+      ],
+      "name": "Francisco Heury Fernandes da Silva",
+      "lattesId": "5386033569320618",
+      "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/5386033569320618",
+      "photo": "/assets/consultores/heury.png",
+      "photoWidth": 146,
+      "photoHeight": 170,
+      "photoSource": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/5386033569320618",
+      "sourceCheckedAt": "2026-12-13"
+    }
+  ],
+  "specialties": [
+    {
+      "id": "agua",
+      "brand": "Water",
+      "name": "Água e hidroquímica",
+      "group": "agua",
+      "icon": "water",
+      "summary": "Monitoramento de águas, poços e efluentes.",
+      "description": "Planejamento de monitoramento de águas superficiais, subterrâneas, poços e efluentes, com interpretação hidroquímica e integração territorial.",
+      "audience": "Empresas, propriedades rurais e instituições com demandas de qualidade da água e monitoramento.",
+      "topics": [
+        "Planos de amostragem e monitoramento",
+        "Interpretação de resultados laboratoriais",
+        "Hidroquímica e investigação de contaminantes",
+        "Mapas de qualidade da água"
+      ],
+      "profiles": "Hidrogeólogos, geólogos, químicos e engenheiros com atuação em recursos hídricos.",
+      "prepare": "Localização, tipo de fonte de água, finalidade do estudo e resultados de análises, se disponíveis.",
+      "image": "agua"
+    },
+    {
+      "id": "geoprocessamento",
+      "brand": "GeoTech",
+      "name": "Geoprocessamento e SIG",
+      "group": "territorio",
+      "icon": "layers",
+      "summary": "Mapas, sensoriamento remoto e análise espacial.",
+      "description": "Integração de mapas, sensoriamento remoto e dados espaciais para compreender o território e apoiar o planejamento ambiental e mineral.",
+      "audience": "Organizações que precisam interpretar uso do solo, bacias hidrográficas, áreas de interesse e mudanças no território.",
+      "topics": [
+        "Sistemas de informação geográfica",
+        "Sensoriamento remoto e séries temporais",
+        "Cartografia e análise de bacias",
+        "Planejamento de levantamentos com drones"
+      ],
+      "profiles": "Especialistas em SIG, geógrafos, geólogos e profissionais de dados geoespaciais.",
+      "prepare": "Área de interesse, objetivo do mapa, escala desejada e bases de dados já disponíveis.",
+      "image": "rochas"
+    },
+    {
+      "id": "ambiental",
+      "brand": "Environmental",
+      "name": "Gestão ambiental",
+      "group": "ambiental",
+      "icon": "leaf",
+      "summary": "Estudos, monitoramento e gestão de resíduos.",
+      "description": "Estruturação de estudos, monitoramento, gestão de resíduos e recuperação ambiental conforme as características de cada empreendimento.",
+      "audience": "Empreendimentos que precisam organizar informações ambientais e definir o escopo de estudos técnicos.",
+      "topics": [
+        "Estudos e apoio ao licenciamento",
+        "Acompanhamento de condicionantes",
+        "Gestão de resíduos",
+        "Recuperação e monitoramento ambiental"
+      ],
+      "profiles": "Engenheiros ambientais, biólogos, geólogos e profissionais habilitados para o escopo.",
+      "prepare": "Atividade do empreendimento, localização, fase do projeto e documentos ambientais existentes.",
+      "image": "chapada"
+    },
+    {
+      "id": "mineracao",
+      "brand": "Mining",
+      "name": "Geologia e mineração",
+      "group": "rochas",
+      "icon": "mountain",
+      "summary": "Pesquisa geológica e caracterização mineral.",
+      "description": "Planejamento de levantamentos geológicos, prospecção, pesquisa mineral e caracterização de depósitos, com organização de dados e evidências.",
+      "audience": "Empresas e titulares de projetos com demandas de pesquisa geológica e avaliação técnica mineral.",
+      "topics": [
+        "Levantamentos geológicos e prospecção",
+        "Programas de pesquisa e amostragem",
+        "Caracterização de depósitos",
+        "Apoio técnico à regularização minerária"
+      ],
+      "profiles": "Geólogos, engenheiros de minas, geofísicos e especialistas em pesquisa mineral.",
+      "prepare": "Localização da área, substância de interesse, estágio da pesquisa e dados técnicos existentes.",
+      "image": "rochas"
+    },
+    {
+      "id": "minerais-criticos",
+      "brand": "Critical Minerals",
+      "name": "Minerais críticos",
+      "group": "rochas",
+      "icon": "crystal",
+      "summary": "Caracterização de minerais estratégicos.",
+      "description": "Frente proposta de pesquisa e caracterização de lítio, terras raras, grafita e nióbio, com interpretação mineralógica e geoquímica.",
+      "audience": "Projetos de pesquisa e instituições interessadas em minerais estratégicos.",
+      "topics": [
+        "Caracterização mineralógica",
+        "Levantamentos geoquímicos",
+        "Pesquisa de minerais estratégicos",
+        "Integração de resultados e dados geológicos"
+      ],
+      "profiles": "Geólogos, mineralogistas, geoquímicos e pesquisadores de materiais.",
+      "prepare": "Objetivo da investigação, origem das amostras, dados disponíveis e estágio do projeto.",
+      "image": "rochas"
+    },
+    {
+      "id": "rochas",
+      "brand": "Stones",
+      "name": "Rochas ornamentais",
+      "group": "rochas",
+      "icon": "stone",
+      "summary": "Investigação de manchas, fissuras e alterações.",
+      "description": "Investigação de manchas, fissuras, oxidação, eflorescências e outras alterações em rochas ornamentais e revestimentos pétreos.",
+      "audience": "Marmorarias, construtoras, arquitetos, responsáveis por edificações e produtores de rochas.",
+      "topics": [
+        "Petrografia e caracterização de rochas",
+        "Investigação de patologias",
+        "Propriedades tecnológicas dos materiais",
+        "Estudos para conservação"
+      ],
+      "profiles": "Geólogos, petrógrafos, cientistas de materiais e especialistas em rochas ornamentais.",
+      "prepare": "Tipo de rocha, fotografias da alteração, ambiente de uso, histórico de instalação e intervenções.",
+      "image": "rochas"
+    },
+    {
+      "id": "agrominerais",
+      "brand": "AgroMinerals",
+      "name": "Agrominerais e solos",
+      "group": "rochas",
+      "icon": "sprout",
+      "summary": "Caracterização mineral e pesquisa de solos.",
+      "description": "Pesquisa de remineralizadores, rochagem e aproveitamento de materiais minerais, com caracterização e avaliação do potencial agronômico.",
+      "audience": "Produtores minerais, organizações rurais e instituições de pesquisa em solos.",
+      "topics": [
+        "Caracterização de agrominerais",
+        "Composição e granulometria",
+        "Avaliação de contaminantes",
+        "Planejamento de pesquisa agronômica"
+      ],
+      "profiles": "Agrônomos, geólogos, mineralogistas e pesquisadores em ciência do solo.",
+      "prepare": "Origem do material, composição conhecida, finalidade pretendida e estudos existentes.",
+      "image": "chapada"
+    },
+    {
+      "id": "pesquisa",
+      "brand": "Research",
+      "name": "Pesquisa e geoquímica",
+      "group": "pesquisa",
+      "icon": "flask",
+      "summary": "Desenho de estudos e interpretação geoquímica.",
+      "description": "Estruturação de pesquisas em geoquímica, solos, mineralogia e agroquímica, incluindo contaminantes em água, solo e sedimentos.",
+      "audience": "Empresas, universidades, laboratórios e grupos de pesquisa com desafios técnicos específicos.",
+      "topics": [
+        "Desenho de estudos e amostragem",
+        "Geoquímica e mineralogia",
+        "Contaminantes em águas e solos",
+        "Interpretação e comunicação de resultados"
+      ],
+      "profiles": "Químicos, geólogos, agrônomos e pesquisadores de áreas relacionadas.",
+      "prepare": "Pergunta de pesquisa, amostras ou dados existentes, métodos disponíveis e prazo desejado.",
+      "image": "agua"
+    },
+    {
+      "id": "esg",
+      "brand": "ESG & Sustainability",
+      "name": "ESG e sustentabilidade",
+      "group": "ambiental",
+      "icon": "globe",
+      "summary": "Diagnóstico, indicadores e planos de ação.",
+      "description": "Frente em estruturação para diagnósticos, indicadores e planos de sustentabilidade conectados à realidade dos empreendimentos.",
+      "audience": "Organizações que buscam compreender sua maturidade e organizar a agenda ambiental, social e de governança.",
+      "topics": [
+        "Diagnóstico de maturidade ESG",
+        "Identificação de temas relevantes",
+        "Planos de ação e responsabilidades",
+        "Indicadores e acompanhamento"
+      ],
+      "profiles": "Especialistas em ESG, gestão ambiental, indicadores sociais e governança.",
+      "prepare": "Setor de atuação, prioridades, indicadores existentes e principais desafios de gestão.",
+      "image": "chapada"
+    },
+    {
+      "id": "conformidade",
+      "brand": "Compliance",
+      "name": "Conformidade técnica",
+      "group": "ambiental",
+      "icon": "check",
+      "summary": "Condicionantes, documentação e responsabilidades.",
+      "description": "Organização técnica de condicionantes, documentação, responsabilidades e evidências ambientais e minerárias.",
+      "audience": "Empreendimentos que precisam acompanhar prazos, documentos e compromissos técnicos.",
+      "topics": [
+        "Organização de condicionantes",
+        "Matrizes de responsabilidades",
+        "Gestão de documentos e evidências",
+        "Educação em conformidade técnica"
+      ],
+      "profiles": "Profissionais de gestão ambiental e minerária e especialistas em conformidade técnica.",
+      "prepare": "Documentos existentes, compromissos a acompanhar, responsáveis e prazos conhecidos.",
+      "image": "rochas"
+    },
+    {
+      "id": "expert-hub",
+      "brand": "Expert Hub",
+      "name": "Consultoria multidisciplinar",
+      "group": "pesquisa",
+      "icon": "network",
+      "summary": "Articulação de competências por projeto.",
+      "description": "Rede em formação para aproximar demandas de empresas e instituições de pesquisadores e consultores de diferentes especialidades.",
+      "audience": "Empresas e instituições com demandas que exigem a combinação de várias competências.",
+      "topics": [
+        "Triagem de demandas",
+        "Mapeamento de competências",
+        "Articulação de pesquisadores e instituições",
+        "Formação de equipes por projeto"
+      ],
+      "profiles": "Pesquisadores, consultores, laboratórios e instituições, conforme a demanda e a qualificação.",
+      "prepare": "Objetivo do projeto, competências necessárias, localização, entregas esperadas e prazo.",
+      "image": "chapada"
+    }
+  ],
+  "articles": [
+    {
+      "id": "qualidade-da-agua",
+      "category": "Água",
+      "title": "O que definir antes de monitorar a qualidade da água",
+      "summary": "Como organizar as informações para conversar sobre um programa de monitoramento.",
+      "image": "agua",
+      "minutes": "2 min",
+      "sections": [
+        [
+          "O objetivo orienta o estudo",
+          "Monitorar uma fonte de abastecimento, acompanhar um efluente e investigar uma alteração em um poço são demandas diferentes. Antes de escolher parâmetros, é preciso entender a finalidade do estudo, o contexto da área e as decisões que os resultados deverão apoiar."
+        ],
+        [
+          "O campo e o laboratório se complementam",
+          "Localização dos pontos, datas, condições de coleta e características da fonte ajudam a interpretar os resultados. A leitura integrada de dados de campo, análises laboratoriais e hidroquímica é parte da proposta da Green Rock Water."
+        ],
+        [
+          "O que reunir para o primeiro contato",
+          "Informe a cidade, o tipo de fonte, o uso da água e o objetivo do monitoramento. Se já houver análises, reúna os resultados com suas datas e pontos de coleta. O escopo de uma nova investigação será definido a partir dessas informações."
+        ]
+      ]
+    },
+    {
+      "id": "inteligencia-territorial",
+      "category": "Geoprocessamento",
+      "title": "Como os mapas apoiam um diagnóstico ambiental",
+      "summary": "O papel dos mapas na conexão entre água, ambiente e planejamento.",
+      "image": "chapada",
+      "minutes": "2 min",
+      "sections": [
+        [
+          "Começar pela decisão",
+          "Um mapa é mais útil quando responde a uma pergunta clara. Entender uma bacia, acompanhar mudanças no uso do solo ou organizar pontos de monitoramento são exemplos de objetivos que orientam a seleção dos dados."
+        ],
+        [
+          "Conectar as camadas",
+          "Relevo, drenagem, cobertura da terra e informações de campo podem ser analisados em conjunto. A proposta GeoTech conecta esses dados em sistemas de informação geográfica e estudos de sensoriamento remoto."
+        ],
+        [
+          "Escala e contexto importam",
+          "Antes de iniciar, compartilhe a área de interesse, a finalidade, a escala pretendida e os arquivos existentes. A resolução e a data dos dados precisam ser compatíveis com a pergunta do projeto."
+        ]
+      ]
+    },
+    {
+      "id": "patologias-em-rochas",
+      "category": "Rochas",
+      "title": "Manchas e fissuras em rochas: o que observar",
+      "summary": "Por que investigar manchas e fissuras antes de escolher uma intervenção.",
+      "image": "rochas",
+      "minutes": "2 min",
+      "sections": [
+        [
+          "Observar antes de tratar",
+          "Uma mancha, fissura ou alteração de cor pode estar associada a diferentes processos. A rocha, o ambiente, os materiais de instalação e o histórico de uso ajudam a compreender o problema."
+        ],
+        [
+          "Uma leitura do material",
+          "A investigação pode combinar observação, petrografia, mineralogia e caracterização tecnológica. A seleção das etapas depende do caso e das informações disponíveis."
+        ],
+        [
+          "Prepare o primeiro contato",
+          "Registre fotografias gerais e de detalhe, o local da aplicação, a data aproximada de instalação e os produtos já utilizados. Essas informações ajudam a estruturar uma avaliação inicial; não substituem a investigação técnica."
+        ]
+      ]
+    },
+    {
+      "id": "esg-na-pratica",
+      "category": "ESG",
+      "title": "Como organizar uma agenda ESG com indicadores",
+      "summary": "Uma agenda de trabalho para conectar diagnóstico, ação e acompanhamento.",
+      "image": "chapada",
+      "minutes": "2 min",
+      "sections": [
+        [
+          "Conhecer o ponto de partida",
+          "Uma agenda ESG reúne dimensões ambientais, sociais e de governança. Na proposta da Green Rock, o trabalho começa pela compreensão do empreendimento, seus temas relevantes e suas informações disponíveis."
+        ],
+        [
+          "Transformar prioridades em plano",
+          "Um plano de ação precisa relacionar objetivos, responsáveis, prazos e indicadores. Água, resíduos, diálogo com comunidades e organização de responsabilidades são exemplos de temas que podem ser analisados conforme o contexto."
+        ],
+        [
+          "Acompanhar com evidências",
+          "Indicadores e relatórios ajudam a acompanhar o que foi executado e o que precisa ser ajustado. A frente ESG está em estruturação e a definição das entregas depende de cada escopo; a proposta não representa uma certificação."
+        ]
+      ]
+    }
+  ]
+}

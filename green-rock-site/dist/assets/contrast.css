@@ -1,0 +1,64 @@
+/* Forest green anchors the identity; lime marks actions and technical icons. */
+:root { --green: #0b3829; --green-2: #146346; --ink: #17392b; --muted: #435d4e; --pale: #e6efe6; --paper: #f5f8f2; --line: #bdcfc0; --accent: #c8ef58; }
+::selection { background: #c8ef58; color: #102e23; }
+.icon { stroke-width: 1.85; }
+.topbar { background: #082f22; color: #f0f6ea; }
+.topbar a { color: #d7f398; }
+.site-header { border-bottom-color: #bed0bf; }
+.main-nav > a:not(.button)[aria-current="page"] { color: #0b3829; border-bottom: 3px solid #74a52c; }
+.button { font-weight: 600; }
+.button-primary { background: #0b3829; border-color: #0b3829; color: #fff; }
+.button-primary:hover { background: #1b6242; border-color: #1b6242; color: #fff; }
+.button-gold { background: #c8ef58; border-color: #c8ef58; color: #102e23; }
+.button-gold:hover { background: #ddff87; border-color: #ddff87; color: #102e23; }
+.button-outline { border-color: #2e6b50; color: #103b2b; }
+.button-outline:hover { background: #0b3829; color: #fff; border-color: #0b3829; }
+.text-link { border-color: #5d8d33; font-weight: 600; }
+.text-link:hover { color: #146346; border-color: #146346; }
+.hero, .page-intro { background: #eaf1e5; }
+.hero h1 em { color: #1c6845; }
+.hero-image { box-shadow: 14px 14px 0 #d1e791; }
+.intro-strip { background: #0b3829; color: #f3f7eb; border: 0; }
+.intro-strip a { color: #f3f7eb; border-color: #7e9a70; }
+.intro-strip a:hover { color: #d7f781; border-color: #d7f781; }
+.intro-strip p { color: #d7f781; }
+.priority-card, .priority-card:last-child { background: #eaf1e5; border-bottom: 3px solid #2d7450; }
+.map-art { background-color: #dcebc8; }
+.eyebrow { color: #2b6548; font-weight: 700; }
+.eyebrow.light, .hub-section .eyebrow, .cta .eyebrow { color: #d6f78c; }
+.icon-box { background: #0b3829; color: #d3f57c; border: 1px solid #0b3829; }
+.expertise-name .icon, .principles-grid .icon, .region-list .icon { color: #146346; }
+.expertise-row:hover { background: #edf5e5; }
+.hub-section, .cta { background: #0a3527; }
+.hub-ledger dt { color: #eff8e5; }
+.hub-ledger dd, .hub-ledger .hub-ledger-note { color: #d6e6d1; }
+.hub-section .text-link, .cta .text-link { color: #d6f78c; border-color: #9cc55e; }
+.solution-card { border-color: #bdcfc0; border-top: 3px solid #2d7450; }
+.solution-card:hover { border-color: #2d7450; box-shadow: 0 8px 24px #0b382911; }
+.solution-card .icon-box { background: #0b3829; color: #d3f57c; }
+.solution-card .brand-label { color: #365c45; }
+.consultant-intro { background: #eaf1e5; border-bottom-color: #b5cab6; }
+.directory-mark { display: inline-flex; padding: 13px; border-radius: 4px; background: #0b3829; color: #d3f57c; }
+.person-card { border-top-color: #146346; border-color: #acc5b2; border-top: 4px solid #146346; box-shadow: 0 3px 12px #0b382906; }
+.person-card:hover, .person-card:focus-within { border-color: #146346; box-shadow: 0 8px 28px #0b382914; }
+.person-area { background: #0b3829; border-left: 3px solid #c8ef58; padding-left: 14px; }
+.person-area p { color: #f6faee; }
+.person-area > .icon { color: #d3f57c; }
+.person-bio { color: #3d5949; }
+.person-tags li { color: #2c5940; border-color: #95b59d; }
+.lattes-link { color: #155b3e; border-color: #559568; font-weight: 600; }
+.filter-chip { border-color: #8fac96; color: #184b33; }
+.filter-chip:hover { background: #e0efc8; color: #103b2b; border-color: #4c8159; }
+.filter-chip[aria-pressed="true"] { background: #0b3829; border-color: #0b3829; color: #fff; }
+.filter-chip[aria-pressed="true"] .icon { color: #d3f57c; }
+.directory-contact-note { background: #e8f1dc; border-left-color: #2d7450; }
+.directory-contact-note > .icon { color: #155b3e; }
+.search-field, .contact-form input:not([type=checkbox]), .contact-form select, .contact-form textarea { border-color: #8ca993; }
+.search-field .icon, .contact-method > .icon { color: #155b3e; }
+.site-footer { background: #06281f; color: #edf6e7; --muted: #c8d9c4; --green: #edf6e7; --ink: #edf6e7; --line: #416151; }
+.site-footer .brand, .footer-grid h2, .site-footer .footer-phone { color: #edf6e7; }
+.site-footer a:hover { color: #d3f57c; }
+:is(a,button,input,select,textarea,summary):focus-visible { outline: 3px solid #286e47; outline-offset: 4px; }
+:is(.site-footer,.topbar,.hub-section,.cta) :is(a,button):focus-visible { outline-color: #c8ef58; }
+@media (max-width: 700px) { .hero-image { box-shadow: 7px 7px 0 #d1e791; } }
+@media print { .person-area, .intro-strip { background: white; color: black; } .person-area p, .person-area > .icon { color: black; } }

@@ -1,0 +1,105 @@
+/* People-first directory. Portrait sizes respect the original Lattes resolution. */
+.consultant-intro { background: #eef3ef; padding-bottom: 52px; border-bottom: 1px solid #dbe5dc; }
+.consultant-intro-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 90px; align-items: center; }
+.consultant-intro h1 { font-size: clamp(3rem,4.6vw,4.3rem); line-height: 1.05; margin-bottom: 24px; }
+.consultant-intro .lead { max-width: 600px; margin-bottom: 0; font-size: 1.0625rem; }
+.directory-intro-note { padding: 10px 0 10px 35px; border-left: 1px solid #b8cbbd; max-width: 380px; }
+.directory-mark { display: block; margin-bottom: 19px; color: #2e6b50; }
+.directory-mark .icon { width: 35px; height: 35px; }
+.directory-intro-note p { font: 500 1.6rem/1.3 var(--heading); letter-spacing: -.035em; margin-bottom: 16px; }
+.directory-intro-note > span:not(.directory-mark) { display: block; font-size: .9375rem; color: #4f6557; line-height: 1.8; }
+.directory-intro-note .text-link { font-size: .875rem; margin-top: 20px; }
+.consultant-directory { padding-top: 42px; }
+.consultant-directory .directory-toolbar { align-items: center; gap: 22px; }
+.consultant-directory .search-field { max-width: 720px; background: white; min-height: 58px; border-color: #9eb5a5; }
+.consultant-directory .search-field:focus-within { outline: 2px solid #2e6b50; outline-offset: 3px; }
+.consultant-directory .search-field input { font-size: 1rem; }
+.consultant-directory .result-count { margin-left: auto; font-size: .9375rem; color: #365d49; font-weight: 600; white-space: nowrap; }
+.consultant-directory .filter-chips { gap: 10px; margin-block: 22px 36px; }
+.consultant-directory .filter-chip { display: inline-flex; align-items: center; gap: 8px; padding: 10px 15px; font-size: .875rem; border-radius: 4px; }
+.consultant-directory .filter-chip .icon { width: 19px; height: 19px; }
+.directory-list-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding-bottom: 20px; border-bottom: 1px solid #d8e2d9; margin-bottom: 26px; }
+.directory-list-heading h2 { font-size: 1.125rem; letter-spacing: -.02em; margin: 0; }
+.directory-list-heading > span { display: flex; align-items: center; gap: 8px; font-size: .8125rem; color: #526958; }
+.directory-list-heading .icon { width: 18px; height: 18px; }
+.people-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px; }
+.person-card { display: flex; flex-direction: column; min-width: 0; padding: 28px; border: 1px solid #cfddd2; border-top: 3px solid #729780; border-radius: 5px; background: #fff; transition: border-color .18s,box-shadow .18s; }
+.person-card:hover, .person-card:focus-within { border-color: #789a83; box-shadow: 0 7px 24px #123c3209; }
+.person-header { display: grid; grid-template-columns: 104px minmax(0,1fr); align-items: center; gap: 24px; min-height: 132px; }
+.consultant-portrait { width: 104px; height: 128px; position: relative; overflow: hidden; border-radius: 4px; background: #e8eee6; border: 1px solid #cdd9cf; }
+.consultant-portrait > span { display: grid; place-items: center; position: absolute; inset: 0; font: 500 2rem var(--heading); color: #466951; }
+.consultant-portrait > img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+.person-header h3 { font-size: 1.25rem; line-height: 1.4; letter-spacing: -.03em; margin: 0 0 14px; overflow-wrap: anywhere; }
+.lattes-link { display: inline-flex; align-items: center; gap: 7px; color: #2e6b50; font-size: .875rem; border-bottom: 1px solid #a8bda8; padding-bottom: 3px; }
+.lattes-link:hover { border-color: #123c32; color: #123c32; }
+.lattes-link .icon { width: 18px; height: 18px; }
+.person-area { display: flex; gap: 13px; align-items: center; margin: 26px 0 16px; padding: 17px 16px; background: #f0f5ef; border-radius: 3px; }
+.person-area > .icon { color: #2e6b50; width: 29px; height: 29px; }
+.person-area p { margin: 0; font-size: 1rem; line-height: 1.55; font-weight: 600; color: #224e3b; }
+.person-bio { font-size: .9375rem; line-height: 1.8; color: #4c6254; margin: 0 0 18px; }
+.person-tags { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 0; margin: 0 0 24px; list-style: none; }
+.person-tags li { font-size: .8125rem; color: #496350; border-bottom: 1px solid #d7e1d5; padding-bottom: 3px; }
+.person-footer { display: flex; justify-content: space-between; align-items: flex-end; gap: 15px; margin-top: auto; padding-top: 20px; border-top: 1px solid #dbe4db; }
+.person-phone span { display: block; color: #596c60; font-size: .75rem; margin-bottom: 6px; }
+.person-phone a { display: inline-flex; align-items: center; gap: 7px; font-size: .9375rem; white-space: nowrap; }
+.person-phone .icon { width: 17px; height: 17px; }
+.person-footer .button { padding: 12px 15px; font-size: .8125rem; min-height: 46px; }
+.directory-contact-note { display: flex; align-items: flex-start; gap: 17px; padding: 24px; background: #edf3ec; margin-top: 35px; border-left: 3px solid #688d71; }
+.directory-contact-note > .icon { color: #2e6b50; margin-top: 3px; }
+.directory-contact-note p { margin: 0; font-size: .9375rem; line-height: 1.8; }
+.directory-contact-note strong { display: block; font-weight: 600; }
+.portrait-source { font-size: .8125rem; color: #526958; margin: 17px 0 0; }
+.portrait-source a { text-decoration: underline; text-underline-offset: 3px; }
+.profile-credits { padding-left: 20px; }
+.profile-credits li { margin-bottom: 12px; }
+@media (max-width: 1100px) {
+ .consultant-intro-grid { gap: 45px; }
+ .person-card { padding: 24px; }
+ .person-header { gap: 18px; grid-template-columns: 90px minmax(0,1fr); }
+ .consultant-portrait { width: 90px; height: 112px; }
+ .person-header h3 { font-size: 1.125rem; }
+ .person-footer { flex-wrap: wrap; align-items: center; }
+ .person-footer .button { width: 100%; margin-top: 4px; font-size: .875rem; }
+}
+@media (max-width: 760px) {
+ .consultant-intro { padding-bottom: 32px; }
+ .consultant-intro .breadcrumb { margin-bottom: 28px; }
+ .consultant-intro-grid { grid-template-columns: 1fr; gap: 0; }
+ .consultant-intro h1 { font-size: 2.8rem; }
+ .consultant-intro .lead { font-size: 1rem; }
+ .directory-intro-note { margin-top: 26px; padding: 0 0 0 18px; max-width: none; }
+ .directory-intro-note .directory-mark, .directory-intro-note > p { display: none; }
+ .directory-intro-note > span:not(.directory-mark) { font-size: .875rem; }
+ .directory-intro-note .text-link { margin-top: 12px; }
+ .consultant-directory { padding-top: 28px; }
+ .consultant-directory .directory-toolbar { gap: 14px; }
+ .consultant-directory .search-field { flex-basis: 100%; min-width: 0; padding-inline: 14px; }
+ .consultant-directory .search-field input { width: 100%; min-width: 0; }
+ .consultant-directory .result-count { margin-left: auto; font-size: .875rem; }
+ .consultant-directory .filter-chips { gap: 8px; margin-block: 16px 30px; }
+ .consultant-directory .filter-chip { font-size: .8125rem; padding: 8px 12px; }
+ .consultant-directory .filter-chip .icon { width: 17px; height: 17px; }
+ .directory-list-heading { display: block; }
+ .directory-list-heading h2 { font-size: 1rem; margin-bottom: 10px; }
+ .directory-list-heading > span { font-size: .75rem; }
+ .people-grid { grid-template-columns: 1fr; gap: 22px; }
+ .person-card { padding: 22px; }
+ .person-header { min-height: 120px; grid-template-columns: 86px minmax(0,1fr); gap: 18px; }
+ .consultant-portrait { width: 86px; height: 108px; }
+ .person-header h3 { font-size: 1.125rem; margin-bottom: 10px; }
+ .lattes-link { font-size: .8125rem; }
+ .person-area { margin-top: 22px; padding: 14px 12px; gap: 10px; }
+ .person-area > .icon { width: 25px; height: 25px; }
+ .person-area p { font-size: .9375rem; }
+ .person-tags { margin-bottom: 20px; }
+ .person-footer { align-items: flex-start; gap: 16px; }
+ .person-phone a { font-size: 1rem; }
+ .directory-contact-note { padding: 20px 17px; gap: 12px; }
+}
+@media (max-width: 360px) {
+ .person-card { padding: 18px; }
+ .person-header { grid-template-columns: 72px minmax(0,1fr); gap: 14px; }
+ .consultant-portrait { width: 72px; height: 96px; }
+ .person-header h3 { font-size: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .person-card { transition: none; } }

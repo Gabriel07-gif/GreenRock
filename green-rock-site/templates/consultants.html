@@ -1,0 +1,26 @@
+<section class="page-intro consultant-intro">
+  <div class="container">
+    <div class="breadcrumb"><a href="/">Início</a><span>/</span>Consultores</div>
+    <div class="intro-layout">
+      <h1>Conheça os<br>consultores.</h1><p class="lead">Água, geociências, química e assessoria jurídica ambiental. Encontre o profissional pela área de atuação.</p>
+    </div>
+  </div>
+</section>
+<section class="section consultant-directory" data-directory data-label-one="profissional" data-label-many="profissionais">
+  <div class="directory-controls"><div class="container">
+    <div class="directory-toolbar">
+      <label class="search-field">{{search_icon}}<span class="sr-only">Buscar consultor por nome, área ou tema</span><input type="search" id="specialty-search" maxlength="120" placeholder="Busque por nome, área ou tema" autocomplete="off"></label>
+      <button type="button" class="clear-search" aria-label="Limpar texto da busca" hidden>Limpar</button>
+      <span class="result-count" id="result-count" role="status" aria-live="polite">{{total}} profissionais</span>
+    </div>
+    <div class="filter-chips" role="group" aria-label="Filtrar consultores por área">{{filters}}</div>
+  </div></div>
+  <div class="container">
+    <div class="directory-list-heading"><h2>Profissionais e áreas de atuação</h2><span>{{book_icon}} Currículos Lattes disponíveis</span></div>
+    <div class="consultants-grid people-grid">{{cards}}</div>
+    <div id="no-results" class="empty-state" hidden>{{search_icon}}<h2>Nenhum profissional encontrado.</h2><p>Tente outro nome, mude a área ou limpe os filtros.</p><button class="button button-primary" id="reset-filters" type="button">Limpar busca e filtros</button></div>
+    <div class="directory-contact-note">{{phone_icon}}<p><strong>Contato centralizado na Green Rock.</strong> O telefone exibido nos perfis é institucional. A solicitação inicia uma conversa sobre seu projeto e a disponibilidade do profissional.</p></div>
+    <p class="portrait-source">Retratos e nomes consultados na Plataforma Lattes. <a href="/creditos/#retratos">Créditos e fontes dos perfis</a>.</p>
+  </div>
+</section>
+<section class="join-strip"><div class="container"><div><p class="eyebrow">GREEN ROCK EXPERT HUB</p><h2>Seu conhecimento pode fazer parte.</h2><p>Apresente sua área de trabalho e o interesse em colaborar com a rede.</p></div><a class="button button-outline" href="/expert-hub/#participar">Conhecer o Expert Hub</a></div></section>
