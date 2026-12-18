@@ -14,7 +14,7 @@ Site em português, com identidade verde profundo, verde mineral e acentos em ve
 
 ## Contato e funcionamento dos formulários
 
-O usuário autorizou usar **(85) 98525-6284 como contato institucional por especialidade**. Nenhum consultor individual foi inventado. O e-mail institucional dos materiais é contato@greenrockambiental.com.br.
+O usuário autorizou usar **(85) 98525-6284 como contato institucional por especialidade**. Nenhum consultor individual foi inventado. O e-mail de atendimento, atualizado por solicitação do usuário em 18/12/2026, é **Greenrockconsultoriambiental@gmail.com**.
 
 Os formulários validam os campos e mostram uma mensagem para revisão. O visitante escolhe abrir e-mail, abrir WhatsApp ou copiar o texto. O envio é concluído no aplicativo escolhido, nunca simulado pelo site. Nenhum dado pessoal é persistido no navegador ou enviado ao servidor pelo formulário. A operação real da caixa de e-mail, da linha telefônica e do WhatsApp precisa ser confirmada pela Green Rock; os testes não enviam mensagens reais.
 
@@ -63,7 +63,7 @@ $env:CHROMIUM_PATH='caminho/para/chrome-headless-shell.exe'
 node qa-browser.cjs
 ```
 
-Capturas e resultados atuais ficam na pasta irmã `green-rock-moss-qa`, fora da publicação. Os documentos originais e suas extrações não estão no diretório público `dist/`.
+Capturas e resultados ficam no diretório definido por `QA_OUTPUT`, fora da publicação. A revisão de 18/12/2026 usou `../green-rock-audit-qa/restore-2026-12-18/`. Os documentos originais e suas extrações não estão no diretório público `dist/`.
 
 ## Limites editoriais preservados
 
@@ -94,10 +94,12 @@ As fotografias de paisagem têm versões de 480, 800, 1200 e 1600 px selecionada
 
 Além de celular, touch e movimento reduzido, a apresentação é omitida quando as APIs do navegador indicam economia de dados, conexão 3G/2G, até 2 GB de memória ou até dois núcleos. Navegadores sem essas APIs seguem as condições de tela, ponteiro e movimento. O site permanece navegável sem JavaScript.
 
-`qa-mobile.cjs` acrescenta cenários de toque, rotação, texto a 200%, seleção de profissional e restrições de recursos. Em Chromium, inclui rede de 1,6 Mbps, latência de 150 ms e CPU 4× mais lenta simuladas. A revisão móvel e seus relatórios ficam em `../green-rock-mobile-qa/`.
+`qa-mobile.cjs` acrescenta cenários de toque, rotação, texto a 200%, seleção de profissional e restrições de recursos. Em Chromium, inclui rede de 1,6 Mbps, latência de 150 ms e CPU 4× mais lenta simuladas. Use `QA_OUTPUT` para definir onde salvar os relatórios.
 
 ## Identidade visual e Vercel
 
-A revis?o de 14/12/2026 usa composi??o editorial, verde profundo, a??es em verde-lima, fotografias amplas e perfis abertos separados por linhas. `identity.css` ? carregado ap?s os demais estilos. Os retratos reais e a anima??o original s?o preservados.
+Veja o [passo a passo de Vercel, Registro.br e reunião online](GUIA-VERCEL-DOMINIO-REUNIAO.md). Em 18/12/2026, o diretório voltou ao cabeçalho e aos cartões aprovados nas imagens do usuário, mantendo busca, filtros, acessibilidade e adaptação móvel.
 
-O arquivo `vercel.json` publica `dist/` sem instalar depend?ncias ou executar um build remoto. Execute `python build.py` antes de commitar altera??es de conte?do. Ao importar o reposit?rio GreenRock na Vercel, selecione `green-rock-site` como Root Directory. Atualize `site-config.json` com o dom?nio de produ??o e regenere as p?ginas antes de publicar nesse dom?nio.
+A revisão visual usa composição editorial, verde profundo, ações em verde-lima, fotografias amplas e diretório com os cartões de consultores aprovados pelo usuário. `identity.css` é carregado após os demais estilos, preservando os cartões definidos em `consultants.css`. Os retratos reais e a animação original são preservados.
+
+O arquivo `vercel.json` publica `dist/` sem instalar dependências ou executar um build remoto. Execute `python build.py` antes de commitar alterações de conteúdo. Ao importar o repositório GreenRock na Vercel, selecione `green-rock-site` como Root Directory. Atualize `site-config.json` com o domínio de produção e regenere as páginas antes de publicar nesse domínio.

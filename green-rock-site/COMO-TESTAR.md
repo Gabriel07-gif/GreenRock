@@ -37,7 +37,7 @@ Se o vídeo falhar ou não carregar em 15 segundos, a apresentação permanece e
 | Especialidades | Abrir cada uma das 11 páginas | Texto completo, contato institucional e área pré-selecionada ao solicitar atendimento |
 | Contato e Hub | Tentar revisar sem preencher, com e-mail inválido ou descrição curta | Erros junto aos campos e foco no primeiro campo inválido |
 | Mensagem | Preencher corretamente, revisar e editar um campo | Prévia correta; qualquer edição invalida a prévia anterior |
-| Destinos | Conferir botões de e-mail e WhatsApp na prévia | contato@greenrockambiental.com.br e +55 85 98525-6284 |
+| Destinos | Conferir botões de e-mail e WhatsApp na prévia | Greenrockconsultoriambiental@gmail.com e +55 85 98525-6284 |
 | Cópia | Copiar a mensagem e colar em um editor | Texto completo; se a permissão de cópia falhar, orientação para copiar manualmente |
 | FAQ e artigos | Expandir dúvidas e abrir os quatro artigos | Conteúdo legível e links funcionando |
 | Erro 404 | Acessar /pagina-inexistente/ | Página Green Rock com caminho para voltar ao site |

@@ -26,6 +26,7 @@ O `vercel.json` também replica os cabeçalhos básicos usados na hospedagem est
 - [Documentação do site](green-rock-site/README.md)
 - [Como testar](green-rock-site/COMO-TESTAR.md)
 - [Publicação e Google](green-rock-site/DEPLOY-E-GOOGLE.md)
+- [Passo a passo: Vercel, Registro.br e reunião online](green-rock-site/GUIA-VERCEL-DOMINIO-REUNIAO.md)
 - [Conteúdo e profissionais](green-rock-site/content.json)
 
 A apresentação com quatro capítulos foi preservada e se adapta às preferências de movimento, ao dispositivo e ao espaço de leitura. Os formulários preparam mensagens para revisão; o envio é concluído pelo visitante no WhatsApp ou e-mail. Os telefones dos perfis são institucionais.

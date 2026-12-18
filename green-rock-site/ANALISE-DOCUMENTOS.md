@@ -16,7 +16,7 @@ Análise realizada para a criação do site Green Rock 2027. As recomendações 
 - Prioridades de comunicação: água e hidroquímica; geoprocessamento e SIG.
 - Foco regional: Nordeste, com eixos temáticos sugeridos para os nove estados.
 - Estrutura proposta: Water, GeoTech, Environmental, Mining, Critical Minerals, Stones, AgroMinerals, Research, ESG & Sustainability, Compliance e Expert Hub.
-- Contato presente nos documentos: (85) 98525-6284 e contato@greenrockambiental.com.br.
+- Contato presente nos documentos: (85) 98525-6284 e contato@greenrockambiental.com.br. O endereço de e-mail do site foi posteriormente atualizado para Greenrockconsultoriambiental@gmail.com, por solicitação direta do usuário em 18/12/2026.
 
 ## Lacunas e decisões
 

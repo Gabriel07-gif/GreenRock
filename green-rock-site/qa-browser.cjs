@@ -40,6 +40,10 @@ async function fillForm(page){
   assert.equal(await p.locator('html').getAttribute('lang'),'pt-BR');
   assert.ok((await p.title()).includes('Green Rock'));
   await images(p);
+  const mailLinks=await p.locator('a[href^="mailto:"]').evaluateAll(els=>els.map(e=>e.getAttribute('href').split('?')[0]));
+  assert.ok(mailLinks.length>0,`${route} has an email contact`);
+  assert.ok(mailLinks.every(h=>h==='mailto:Greenrockconsultoriambiental@gmail.com'),`${route} uses the current email`);
+  assert.ok(!(await p.content()).includes('contato@greenrockambiental.com.br'),`${route} has no outdated email`);
   (await p.locator('a[href^="/"]').evaluateAll(els=>els.map(e=>e.getAttribute('href')))).forEach(h=>links.add(h));
   await p.addScriptTag({path:AXE});
   const violations=await p.evaluate(async()=> (await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','best-practice']}})).violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))})));
@@ -89,7 +93,7 @@ async function fillForm(page){
   assert.match(await preview.locator('.message-body').textContent(),/<script>alert\(1\)<\/script>/);
   const wa=new URL(await preview.locator('.message-whatsapp').getAttribute('href'));
   assert.equal(wa.hostname,'wa.me');assert.equal(wa.pathname,'/5585985256284');assert.match(wa.searchParams.get('text'),/Água e hidroquímica/);
-  assert.ok((await preview.locator('.message-email').getAttribute('href')).startsWith('mailto:contato@greenrockambiental.com.br?'));
+  assert.ok((await preview.locator('.message-email').getAttribute('href')).startsWith('mailto:Greenrockconsultoriambiental@gmail.com?'));
   await form.locator('[name=message]').fill('Mensagem atualizada com informações do projeto.');assert.equal(await preview.isVisible(),false);
   assert.equal(await preview.locator('.message-whatsapp').getAttribute('href'),'https://wa.me/5585985256284');
   await submit.click();assert.match(await preview.textContent(),/Mensagem atualizada/);
